@@ -1,0 +1,15 @@
+body {
+    text-align: center;
+}
+
+h1 {
+    background-color: rgb(99, 211, 255);
+}
+
+#textarea {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+p {
+    font-size: 30px;
+}
